@@ -1,7 +1,6 @@
 // 3D Builder's texts (Stellar reads this without running it: plain texts only).
 export default {
   nl: {
-    description: '3D-modellen maken en met prompts verbeteren, met sand3d en Blender.',
     command: { open: '3D Builder openen', installBlender: '3D Builder: Blender installeren', setupStudio: '3D Builder: 3D Studio inrichten' },
     setting: {
       agent: 'Agent voor de werkchat',
@@ -81,7 +80,6 @@ export default {
     },
   },
   en: {
-    description: 'Make 3D models and improve them with prompts, using sand3d and Blender.',
     command: { open: 'Open 3D Builder', installBlender: '3D Builder: install Blender', setupStudio: '3D Builder: set up 3D Studio' },
     setting: {
       agent: 'Agent of the worker chat',
