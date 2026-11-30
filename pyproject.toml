@@ -1,0 +1,8 @@
+[project]
+name = "three-d-studio"
+version = "0.1.0"
+requires-python = ">=3.13,<3.14"
+dependencies = [
+    "sand3d==1.6.3",
+    "shapely>=2.2.0",
+]

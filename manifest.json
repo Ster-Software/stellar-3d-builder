@@ -1,0 +1,70 @@
+{
+  "name": "3d-builder",
+  "publisher": "ster-software",
+  "displayName": "3D Builder",
+  "version": "0.1.2",
+  "description": "%description%",
+  "icon": "Cube",
+  "repository": "Ster-Software/stellar-3d-builder",
+  "main": "main.mjs",
+  "mcp": "mcp.mjs",
+  "engines": {
+    "stellar": ">=2.0.2"
+  },
+  "permissions": [
+    "files",
+    "processes",
+    "network"
+  ],
+  "panels": [
+    {
+      "id": "3d-builder",
+      "title": "3D Builder",
+      "icon": "Cube"
+    }
+  ],
+  "commands": [
+    {
+      "id": "3d-builder.open",
+      "title": "%command.open%",
+      "icon": "Cube"
+    },
+    {
+      "id": "3d-builder.installBlender",
+      "title": "%command.installBlender%",
+      "icon": "Download"
+    },
+    {
+      "id": "3d-builder.setupStudio",
+      "title": "%command.setupStudio%",
+      "icon": "Wrench"
+    }
+  ],
+  "settings": [
+    {
+      "key": "3d-builder.agent",
+      "type": "enum",
+      "label": "%setting.agent%",
+      "description": "%setting.agentHint%",
+      "default": "claude",
+      "values": [
+        {
+          "value": "claude",
+          "label": "Claude"
+        },
+        {
+          "value": "codex",
+          "label": "Codex"
+        }
+      ]
+    },
+    {
+      "key": "3d-builder.studioHome",
+      "type": "path",
+      "directory": true,
+      "label": "%setting.studioHome%",
+      "description": "%setting.studioHomeHint%",
+      "default": ""
+    }
+  ]
+}
