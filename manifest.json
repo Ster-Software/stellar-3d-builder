@@ -2,7 +2,7 @@
   "name": "3d-builder",
   "publisher": "ster-software",
   "displayName": "3D Builder",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "description": "3D-modellen maken en met prompts verbeteren, met sand3d en Blender.",
   "icon": "icon.png",
   "repository": "Ster-Software/stellar-3d-builder",

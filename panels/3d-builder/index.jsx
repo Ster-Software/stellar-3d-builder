@@ -180,7 +180,7 @@ function Builder({ extension, state, status }) {
             ) : <Empty className="flex-1">{t('needsStellar')}</Empty>}
           </div>
           {draftShown && (
-            <div className="min-h-0 shrink-0 overflow-hidden border-l border-border bg-card" style={{ width: clampChat(chatWidth) }}>
+            <div className="min-h-0 shrink-0 overflow-hidden border-l border-border" style={{ width: clampChat(chatWidth) }}>
               <EmbeddedChat skill="3d-builder" chat={draft} placeholder={placeholderNew} emptyTitle={t('greeting.newTitle')} emptyText={t('greeting.newText')} />
             </div>
           )}
@@ -316,7 +316,7 @@ function Builder({ extension, state, status }) {
         </div>
         {chatShown && (
           // The conversation beside the viewer (wide enough), against the right side, with its composer at the bottom.
-          <div className="relative flex min-h-0 shrink-0 flex-col border-l border-border bg-card" style={{ width: clampChat(chatWidth) }}>
+          <div className="relative flex min-h-0 shrink-0 flex-col border-l border-border" style={{ width: clampChat(chatWidth) }}>
             {Resizer && (
               <Resizer axis="x" size={clampChat(chatWidth)} className="-left-1 right-auto"
                 onResize={(start, delta) => setChatWidth(clampChat(start - delta))} onReset={() => setChatWidth(CHAT_WIDTH_PX)} />
